@@ -237,3 +237,7 @@ delinquency-rate:
 official-price-realization-rate:
   title: "공시가격 현실화율"
   aliases: ["현실화율", "시세반영률"]
+
+equity-accumulation-public-sale:
+  title: "지분적립형 공공분양"
+  aliases: ["지분적립형", "지분적립형 분양", "지분적립형 공공분양주택"]
