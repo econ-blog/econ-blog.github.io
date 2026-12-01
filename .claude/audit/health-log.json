@@ -1,5 +1,5 @@
 {
-  "last_monthly": "2026-11",
+  "last_monthly": "2026-12",
   "runs": [
     {
       "date": "2026-08-28",
@@ -35,6 +35,13 @@
       "notified": true,
       "fixes": 2,
       "human_items": 3
+    },
+    {
+      "date": "2026-12-01",
+      "monthly_report": true,
+      "notified": true,
+      "fixes": 1,
+      "human_items": 2
     }
   ]
 }

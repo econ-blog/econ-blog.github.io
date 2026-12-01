@@ -1,7 +1,7 @@
 ---
-title: "서학개미"
+title: "서학개미 뜻: 해외주식 사는 개인투자자(retail investor)"
 date: 2026-09-28T05:21:09+09:00
-description: "국내 증권사 계좌로 미국 등 해외 상장 주식을 직접 매매하는 국내 개인 투자자를 가리키는 말입니다."
+description: "서학개미는 국내 증권사 계좌로 미국 등 해외 상장 주식을 직접 매매하는 국내 개인 투자자(retail investor)를 가리키는 말입니다."
 tags: ["용어사전"]
 draft: false
 ---
