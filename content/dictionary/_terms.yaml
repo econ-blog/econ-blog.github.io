@@ -241,3 +241,7 @@ official-price-realization-rate:
 equity-accumulation-public-sale:
   title: "지분적립형 공공분양"
   aliases: ["지분적립형", "지분적립형 분양", "지분적립형 공공분양주택"]
+
+pension-contribution-rate:
+  title: "국민연금 보험료율"
+  aliases: ["보험료율", "연금 보험료율", "국민연금 보험료"]
