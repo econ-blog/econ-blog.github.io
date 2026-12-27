@@ -245,3 +245,7 @@ equity-accumulation-public-sale:
 pension-contribution-rate:
   title: "국민연금 보험료율"
   aliases: ["보험료율", "연금 보험료율", "국민연금 보험료"]
+
+youth-beotimmok-jeonse-loan:
+  title: "버팀목 전세자금대출"
+  aliases: ["버팀목대출", "청년 버팀목", "청년 버팀목 전세자금대출", "버팀목 전세대출"]
