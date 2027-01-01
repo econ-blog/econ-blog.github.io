@@ -1,0 +1,27 @@
+{{- /*
+  /dictionary/ 한 장짜리 용어 색인. 2027-01-01 월간 점검(H-2027-01-01-1)이 붙였다.
+  PaperMod 기본 list는 10개씩 잘라 /dictionary/page/2~6/에 나머지를 숨긴다 — 구글이
+  주기적으로 다시 읽는 색인된 허브가 용어 59개 중 10개만 링크하고 있었다(SEO C5 클릭
+  깊이 4~5, 20건이 사전). 전부 한 장에 두면 모든 용어가 홈에서 두 번 클릭 안이다.
+*/ -}}
+{{- define "main" }}
+<header class="page-header">
+  {{- partial "breadcrumbs.html" . }}
+  <h1>{{ .Title }}</h1>
+  {{- with .Content }}
+  <div class="post-description">{{ . }}</div>
+  {{- end }}
+</header>
+
+<div class="post-content">
+  <p>용어 {{ len .RegularPages }}개 · 가나다순</p>
+  <dl class="glossary">
+    {{- range .RegularPages.ByTitle }}
+    <dt><a href="{{ .Permalink }}">{{ .Title }}</a></dt>
+    {{- with .Description }}
+    <dd>{{ . }}</dd>
+    {{- end }}
+    {{- end }}
+  </dl>
+</div>
+{{- end }}
